@@ -174,20 +174,22 @@ approach:
 
 </div>
 
-> A complete **MERN-stack enterprise HR and payroll system** with statutory compliance (EPF, Gratuity), role-based access control, attendance tracking, contract management, payrun wizards, PDF payslip generation, email dispatch, and analytics dashboards built with Recharts.
+> A **MERN-stack HR and payroll platform** featuring RBAC (`ADMIN`, `HR_MANAGER`, `PAYROLL_USER`, `HR_PAYROLL_MANAGER`, `EMPLOYEE`), single-active contract overlap validation, a Shunting-yard RPN formula engine, a 5-step payrun wizard, PDFKit payslips, and Recharts analytics *(runs locally on MongoDB using a 50-employee synthetic seed dataset, configurable demo EPF 12% / Gratuity 4.81% rules, simulated payslip `EmailOutbox` dispatch records, and database-only `PAID` tracking without real bank transfers)*.
 
 | Feature | Description |
 |---|---|
-| 🔐 **User Control** | HR-provisioned accounts with auto-password generation & RBAC |
-| 📝 **Contract & Salary** | Single-active contract enforcement with dynamic salary structure linking |
-| ⏱️ **Attendance** | Real-time clock-in/out with automated missing checkout alerts |
+| 🔐 **User Control** | HR-provisioned accounts with fail-closed JWT auth & role-scoped RBAC guards |
+| 📝 **Contract & Salary** | Single-active contract overlap guards with fixed, percentage & RPN formula rules |
+| ⏱️ **Attendance** | Clock-in/out state validation with `>16h` `MISSING_CHECKOUT` flagging & edit audit logs |
 | 🏖️ **Time Off** | Auto leave-balance deduction with multi-tier HR approval workflow |
-| 💰 **Payroll Engine** | Statutory EPF (12%), Gratuity (4.81%), and 5-step batch payrun wizard |
+| 💰 **Payroll Engine** | Configurable demo EPF (12%), Gratuity (4.81%), and 5-step batch payrun wizard |
 | 📊 **Analytics** | Role-tailored executive KPIs with interactive Recharts visualizations |
-| 📨 **Email Outbox** | Automated credential and payslip PDF delivery with audit logging |
+| 📨 **Email Outbox** | HR credential SMTP dispatch (console fallback when unset) + simulated payslip `EmailOutbox` logs |
 
 <div align="center">
 
+[![Portfolio Case Study](https://img.shields.io/badge/PORTFOLIO_CASE_STUDY-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://venkatreddy71.github.io/#/projects/peoplepay360)
+&nbsp;
 [![View Repository](https://img.shields.io/badge/VIEW_REPOSITORY-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Venkatreddy71/Peoplepay360)
 
 </div>
@@ -218,19 +220,21 @@ approach:
 
 </div>
 
-> An AI-powered **enterprise sustainability platform** built to monitor carbon emissions across Scopes 1–3, track environmental compliance audits, automate CSR engagement, and deliver predictive sustainability insights powered by Groq & Llama 3.
+> An **ESG tracking platform** built on PostgreSQL + Prisma (`23` models) with JWT auth, Groq Llama-3.3 contextual analysis, and Tesseract/PDF document ingestion *(live API powers auth, KPIs, AI advisor & OCR uploads, while interactive sub-tab tables run on browser sample `mockData.js`, OCR persists truncated `1,000`-char raw text, Socket.io handles room handshake, and forecasts are LLM prompt narratives)*.
 
 | Feature | Description |
 |---|---|
-| 🤖 **AI Sustainability Advisor** | Context-aware Groq & Llama-3 agent for recommendations, risk scoring & forecasting |
-| 🌿 **Carbon Intelligence** | Granular CO2e emission logging across operational scopes, departments, and assets |
-| ⚡ **Real-Time Collaboration** | Persistent WebSocket connection via Socket.io for instant company-wide synchronization |
-| 📄 **Document Intelligence** | Automated ESG sustainability report metric extraction using Tesseract.js OCR |
-| 🗄️ **Relational Data Layer** | PostgreSQL database with type-safe schema definitions and migrations via Prisma ORM |
-| 🐳 **Containerized Architecture** | Complete multi-container orchestration with Docker and Docker Compose |
+| 🤖 **AI Sustainability Advisor** | Context-aware Groq Llama-3.3 recommendations, risk summaries & LLM trend narratives |
+| 🌿 **Carbon & ESG Data** | Live PostgreSQL + Prisma aggregates alongside browser sample `mockData.js` workspace tables |
+| ⚡ **Socket.io Rooms** | Persistent WebSocket `joinRoom` handshake ready for live room event expansion |
+| 📄 **Document OCR** | Authenticated Multer upload storing raw text (`Tesseract.js` / `pdf-parse`) in PostgreSQL |
+| 🗄️ **Relational Data Layer** | 23-model PostgreSQL schema via Prisma ORM with audit logging & Swagger API docs |
+| 🐳 **Containerized Backend** | Local PostgreSQL 15 + Express API orchestration with Docker and Docker Compose |
 
 <div align="center">
 
+[![Portfolio Case Study](https://img.shields.io/badge/PORTFOLIO_CASE_STUDY-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://venkatreddy71.github.io/#/projects/ecosphere)
+&nbsp;
 [![View Repository](https://img.shields.io/badge/VIEW_REPOSITORY-06B6D4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Venkatreddy71/EcoSphere)
 
 </div>
@@ -244,11 +248,12 @@ approach:
 <img src="https://img.shields.io/badge/AI_AGENT_%26_FINTECH-D97706?style=for-the-badge&logoColor=white" alt="PayBridge" />
 
 ### [PayBridge](https://github.com/Venkatreddy71/paybridge)
-**Autonomous Cross-Border Payment & Multi-Bank FX Intelligence Agent**
+**AI Cross-Border FX & Bank Spread Comparison Prototype**
 
 <br/>
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
 ![Claude AI](https://img.shields.io/badge/Anthropic_Claude-D97706?style=flat-square&logo=anthropic&logoColor=white)
@@ -259,17 +264,19 @@ approach:
 
 </div>
 
-> An autonomous **AI financial agent** designed to process cross-border invoices, query real-time multi-bank FX spreads, calculate hidden fee savings, and execute dynamic payment routing using Anthropic Claude tool-calling architecture.
+> A conversational **cross-border FX advisory prototype** using an Anthropic Claude tool-calling loop (`get_fx_rate`, `calculate_savings`, `compare_all_banks`, `get_payment_status`) with a plain-text Groq fallback *(uses live `OpenExchangeRates`/`open.er-api.com`/fallback rates alongside static `BANK_SPREADS` reference markups and simulated `PB-001`/`PB-002` demo settlements; executes no real transfers)*.
 
 | Feature | Description |
 |---|---|
-| 🧠 **Agentic Tool-Calling** | Multi-tool orchestrator dynamically invoking bank spread, FX rate, and savings modules |
-| 💱 **Live FX Intelligence** | Real-time interbank rate extraction and normalization via OpenExchangeRates API |
-| 🔍 **Hidden Spread Analytics** | Transparent fee comparative matrix highlighting markup spreads across commercial banks |
-| 💬 **Conversational UX** | Natural language invoice input with instant structured financial breakdown cards |
+| 🧠 **Agentic Tool-Calling** | Primary Claude Sonnet tool loop with automatic non-tool Groq chat fallback |
+| 💱 **Live FX Lookup** | Tiered interbank rate resolution (`OpenExchangeRates` → `open.er-api.com` → offline fallback) with 60s cache |
+| 🔍 **Spread Comparison** | Estimated markup breakdown comparing `0.5%` target spread vs static commercial bank rates |
+| 💬 **Interactive Local UI** | React + Vite chat interface paired with FX rate card, spread table & savings calculator |
 
 <div align="center">
 
+[![Portfolio Case Study](https://img.shields.io/badge/PORTFOLIO_CASE_STUDY-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://venkatreddy71.github.io/#/projects/paybridge)
+&nbsp;
 [![View Repository](https://img.shields.io/badge/VIEW_REPOSITORY-D97706?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Venkatreddy71/paybridge)
 
 </div>
@@ -283,7 +290,7 @@ approach:
 <img src="https://img.shields.io/badge/DATA_ENGINEERING_%26_BI-10B981?style=for-the-badge&logoColor=white" alt="Retail Data Pipeline" />
 
 ### [Retail Data Pipeline](https://github.com/Venkatreddy71/retail-data-pipeline)
-**Automated Cloud ETL Pipeline & Interactive Analytics Dashboard**
+**Python ETL Pipeline, MySQL Star Schema & Streamlit BI Dashboard**
 
 <br/>
 
@@ -292,28 +299,25 @@ approach:
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
-![Aiven Cloud](https://img.shields.io/badge/Aiven_Cloud-FF3554?style=flat-square&logo=aiven&logoColor=white)
 
 <br/><br/>
 
 </div>
 
-> A cloud-deployed **data engineering pipeline** that automates the ingestion, cleaning, and dimensional modeling of 10,000+ sales records into a Star Schema on Aiven Cloud MySQL, powering a real-time BI dashboard on Streamlit Cloud.
+> A local **data engineering pipeline** that ingests synthetic (`Customer_1..1000`, `Product_1..100`) or custom uploaded sales CSVs, normalizes columns via fuzzy Pandas mapping, loads a MySQL Star Schema (`fact_sales` + 3 dimensions), and powers interactive Streamlit + Plotly analytics.
 
 | Feature | Description |
 |---|---|
-| 🔄 **Automated ETL** | Raw CSV cleaning, standardization, and batch loading via Pandas & MySQL Connector |
-| 🏗️ **Dimensional Star Schema** | Production schema with fact tables (`fact_sales`) and dimension tables for reporting |
-| 📈 **Interactive BI Dashboard** | Executive KPI metric cards, category volume analysis, and regional charts via Plotly |
-| ☁️ **Cloud Deployment** | Hosted live on Streamlit Cloud connected to a remote Aiven MySQL cluster |
+| 🔄 **On-Demand ETL** | Exact + fuzzy schema mapping, deduplication & cleaning via Pandas + `mysql-connector-python` |
+| 🏗️ **Dimensional Star Schema** | `fact_sales` linked via foreign keys to `dim_customers`, `dim_products`, and `dim_regions` |
+| 📈 **Interactive BI Dashboard** | Executive KPIs, Plotly visualizations & 11 SQL window/CTE analytical queries |
+| 🧪 **Synthetic & Custom Mode** | Built-in `generate_data.py` synthetic dataset and placeholder fallbacks for missing CSV columns |
 
 <div align="center">
 
-[![Live Portfolio](https://img.shields.io/badge/PORTFOLIO_&_CASE_STUDIES-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://venkatreddy71.github.io/#/projects/retail-data-pipeline)
+[![Portfolio Case Study](https://img.shields.io/badge/PORTFOLIO_CASE_STUDIES-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://venkatreddy71.github.io/#/projects/retail-data-pipeline)
 &nbsp;
 [![View Repository](https://img.shields.io/badge/VIEW_REPOSITORY-10B981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Venkatreddy71/retail-data-pipeline)
-&nbsp;
-[![Streamlit App](https://img.shields.io/badge/STREAMLIT_CLOUD_(MAY_SLEEP)-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://venkatreddy71-retail-data-pipeline-dashboard-jiexkt.streamlit.app/)
 
 </div>
 
@@ -379,7 +383,7 @@ approach:
 🤖 Agentic AI & Tool-Calling       ← Autonomous agents with Claude & Groq
 🌐 Portfolio Engineering           ← React + TypeScript at venkatreddy71.github.io
 🐳 Container Orchestration         ← Docker & Docker Compose workflows
-📊 Data Engineering at Scale       ← ETL pipelines, star schemas, cloud MySQL
+📊 Data Engineering at Scale       ← ETL pipelines, star schemas & MySQL analytics
 ⚡ Real-Time Systems                ← WebSockets & Socket.io enterprise patterns
 ```
 
