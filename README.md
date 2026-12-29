@@ -21,6 +21,7 @@
 
 <!-- ═══════════════ PROFILE BADGES ═══════════════ -->
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-venkatreddy71.github.io-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://venkatreddy71.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Venkat_Marthala-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/venkat-marthala/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/4LIQemzocC/)
 [![GitHub](https://img.shields.io/badge/GitHub-Venkatreddy71-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Venkatreddy71)
@@ -156,7 +157,7 @@ approach:
 
 <img src="https://img.shields.io/badge/FLAGSHIP_PROJECT-6366F1?style=for-the-badge&logoColor=white" alt="Flagship" />
 
-### [PeoplePay360](https://github.com/Venkatreddy71/odoo-hackathon)
+### [PeoplePay360](https://github.com/Venkatreddy71/Peoplepay360)
 **Enterprise HR and Payroll Management Platform**
 
 <br/>
@@ -187,7 +188,7 @@ approach:
 
 <div align="center">
 
-[![View Repository](https://img.shields.io/badge/VIEW_REPOSITORY-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Venkatreddy71/odoo-hackathon)
+[![View Repository](https://img.shields.io/badge/VIEW_REPOSITORY-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Venkatreddy71/Peoplepay360)
 
 </div>
 
@@ -308,9 +309,11 @@ approach:
 
 <div align="center">
 
-[![Live Dashboard](https://img.shields.io/badge/LIVE_DASHBOARD-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://venkatreddy71-retail-data-pipeline-dashboard-jiexkt.streamlit.app/)
+[![Live Portfolio](https://img.shields.io/badge/PORTFOLIO_&_CASE_STUDIES-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://venkatreddy71.github.io/#/projects/retail-data-pipeline)
 &nbsp;
 [![View Repository](https://img.shields.io/badge/VIEW_REPOSITORY-10B981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Venkatreddy71/retail-data-pipeline)
+&nbsp;
+[![Streamlit App](https://img.shields.io/badge/STREAMLIT_CLOUD_(MAY_SLEEP)-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://venkatreddy71-retail-data-pipeline-dashboard-jiexkt.streamlit.app/)
 
 </div>
 
@@ -326,12 +329,11 @@ approach:
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Venkatreddy71&show_icons=true&theme=radical&border_color=7c3aed&bg_color=0d1117&title_color=a855f7&icon_color=06b6d4&text_color=c9d1d9&ring_color=ec4899" width="49%" alt="GitHub Stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Venkatreddy71&layout=compact&theme=radical&border_color=7c3aed&bg_color=0d1117&title_color=a855f7&text_color=c9d1d9&langs_count=8&hide=shell" width="49%" alt="Top Languages"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Venkatreddy71&theme=radical&border=7c3aed&background=0d1117&stroke=a855f7&ring=ec4899&fire=06b6d4&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=a855f7&sideLabels=a855f7&dates=8b949e" width="75%" alt="GitHub Streak"/>
 
 <br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Venkatreddy71&theme=radical&border=7c3aed&background=0d1117&stroke=a855f7&ring=ec4899&fire=06b6d4&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=a855f7&sideLabels=a855f7&dates=8b949e" width="70%" alt="GitHub Streak"/>
+[![Explore Full Engineering Portfolio](https://img.shields.io/badge/EXPLORE_PORTFOLIO_&_CASE_STUDIES-venkatreddy71.github.io-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white)](https://venkatreddy71.github.io/)
 
 </div>
 
@@ -375,7 +377,7 @@ approach:
 ```
 🧩 Data Structures & Algorithms     ← Problem solving in Java (LeetCode)
 🤖 Agentic AI & Tool-Calling       ← Autonomous agents with Claude & Groq
-🔗 Blockchain Development          ← iov-blockchain architecture
+🌐 Portfolio Engineering           ← React + TypeScript at venkatreddy71.github.io
 🐳 Container Orchestration         ← Docker & Docker Compose workflows
 📊 Data Engineering at Scale       ← ETL pipelines, star schemas, cloud MySQL
 ⚡ Real-Time Systems                ← WebSockets & Socket.io enterprise patterns
@@ -395,6 +397,10 @@ approach:
 
 <div align="center">
 
+<a href="https://venkatreddy71.github.io/">
+<img src="https://img.shields.io/badge/Portfolio-Website-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+</a>
+&nbsp;
 <a href="https://www.linkedin.com/in/venkat-marthala/">
 <img src="https://img.shields.io/badge/LinkedIn-Venkat_Marthala-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
